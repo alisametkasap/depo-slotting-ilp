@@ -1,0 +1,7 @@
+MAKALEYE YAZILACAK OTOMATİK ÖZET (sentetik veri, seed=42)
+- S1 (1.000 rastgele atama): ort. 11,557 m/gün, %95 aralık [10,785; 12,345]. Rastgele atamaların %100'inde kimyasal ayrım ihlali, %6'inde 65 palet/gün sınırı ihlali var.
+- Sınıf-bazlı ABC ort. 8,436 m/gün; S2 (COI) 7,992; S3 8,020 m/gün.
+- S3, S1 medyan çekilişe göre %30.61, S2'ye göre %0.35 fazla mesafe.
+- Gerçek kimyasal izolasyon (yalnızca R12) ek maliyeti: %0.88.
+- Dikey slotting dahil süre: S1 1436 saat/yıl -> S3+dikey 1217 saat/yıl.
+- Ekonomi (varsayımlarla): yatırım 131,360 EUR, NPV -7,641 EUR, geri ödeme 6.5 yıl; taşma faydası olmadan geri ödeme inf yıl.
