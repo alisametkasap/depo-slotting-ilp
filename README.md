@@ -4,7 +4,7 @@ Bu depo, "Bir Endüstriyel Yedek Parça Dağıtım Deposunda Kapasite Planlamas�
 Ekipmanı Seçimi ve Trafik-Güvenlik Kısıtlı Ürün Yerleştirme (Slotting) Optimizasyonu"
 makalesindeki tüm sayısal sonuçları yeniden üretir.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KULLANICI/depo-slotting-ilp/blob/main/depo_slotting_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alisametkasap/depo-slotting-ilp/blob/main/depo_slotting_colab.ipynb)
 
 > **Not:** Veri **sentetiktir**. 1.200 m² alana, 30 SKU'ya ve makaledeki ABC yapısına
 > (A: 6 SKU / 172, B: 9 SKU / 57, C: 15 SKU / 21 palet/gün) kalibre edilmiş örnek bir depoyu
